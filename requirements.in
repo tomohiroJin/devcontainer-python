@@ -1,6 +1,6 @@
-ipython==9.18.1
+ipython==9.19.1
 mypy==2.4.1
-prek==0.5.11
+prek==0.5.12
 pytest==9.2.0
 pytest-cov==7.1.0
 pytest-watcher==0.6.3
